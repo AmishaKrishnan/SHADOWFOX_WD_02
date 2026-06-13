@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Royal Challengers Bangalore - Fan Site</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <img src="ASSETS/RCBICON.png" alt="RCB logo" class="logo">
+        <h1>Royal Challengers Bangalore</h1>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#team">Team</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#stats">Statistics</a>
+        <a href="#fan">Fan Zone</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <h2>Ee Sala Cup Namdu</h2>
+        <p class="lead">Cheer for Royal Challengers Bangalore — passion, flair and fearless cricket.</p>
+        <div class="hero-stats">
+          <div><strong id="next-match-countdown">Loading countdown...</strong><div class="muted">to next match</div></div>
+          <div><strong id="team-wins">--</strong><div class="muted">Total Wins</div></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="team">
+      <h2>RCB Team Showcase</h2>
+      <div class="team-showcase-card">
+        <img id="team-showcase-image" src="ASSETS/RCBTEAM.JPG" alt="RCB Team">
+      </div>
+    </section>
+
+    <section id="players-section">
+      <h2>Players</h2>
+      <div id="players-grid" class="grid"></div>
+    </section>
+
+    <section id="schedule">
+      <h2>Upcoming Matches</h2>
+      <table id="schedule-table">
+        <thead><tr><th>Date</th><th>Opponent</th><th>Venue</th><th>Result</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="schedule-note">Green rows show RCB wins and red rows show defeats. Upcoming fixtures are marked as "Upcoming."</p>
+    </section>
+
+    <section id="stats">
+      <h2>Statistics Dashboard</h2>
+      <div class="stats-grid">
+        <div class="card"><h3>Win %</h3><div id="stat-winpct">--</div></div>
+        <div class="card"><h3>Highest Run Scorer</h3><div id="stat-highest-run">--</div></div>
+        <div class="card"><h3>Highest Wicket Taker</h3><div id="stat-highest-wkt">--</div></div>
+        <div class="card"><h3>Most Sixes</h3><div id="stat-most-sixes">--</div></div>
+      </div>
+      <div class="charts">
+        <canvas id="runsChart"></canvas>
+      </div>
+    </section>
+
+    <section id="fan">
+      <h2>Fan Zone</h2>
+      <div class="fan-grid">
+        <div class="card">
+          <h3>Favorite Player Poll</h3>
+          <div id="poll-container">
+            <p>Who is your Player of the Season?</p>
+            <form id="poll-form">
+              <label><input type="radio" name="choice" value="Virat Kohli" checked> Virat Kohli</label>
+              <label><input type="radio" name="choice" value="Faf du Plessis"> Faf du Plessis</label>
+              <label><input type="radio" name="choice" value="Glenn Maxwell"> Glenn Maxwell</label>
+              <label><input type="radio" name="choice" value="Other"> Other</label>
+              <div class="poll-actions">
+                <button type="submit">Vote</button>
+                <button type="button" id="view-results">View Results</button>
+              </div>
+            </form>
+            <div id="poll-results" class="results"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Quick Quiz</h3>
+          <div id="quiz">
+            <div class="q">Who scored the most runs for RCB?</div>
+            <div class="answers">
+              <button data-a="Virat Kohli">Virat Kohli</button>
+              <button data-a="AB de Villiers">AB de Villiers</button>
+              <button data-a="Chris Gayle">Chris Gayle</button>
+            </div>
+            <div id="quiz-result" class="muted"></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Fan Comments</h3>
+          <textarea id="comment-text" placeholder="Share your thoughts"></textarea>
+          <button id="comment-submit">Post Comment</button>
+          <div id="comments-list"></div>
+        </div>
+        <div class="card">
+          <h3>RCB Chant</h3>
+          <button id="chant-button">Ee Sala Cup Namdu!</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Made with ❤️ for RCB fans.</div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop">↑ Top</button>
+  <script src="script.js" defer></script>
+</body>
+</html>

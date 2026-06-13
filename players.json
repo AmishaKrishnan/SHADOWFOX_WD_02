@@ -1,0 +1,14 @@
+[
+  {"name":"Virat Kohli","role":"Batsman","nationality":"India","image":"ASSETS/VIRATKOHLI.png","runs":6500,"wickets":0,"sixes":450},
+  {"name":"Faf du Plessis","role":"Batsman","nationality":"South Africa","image":"ASSETS/FAFDUPLESSISpng.png","runs":3300,"wickets":2,"sixes":120},
+  {"name":"Glenn Maxwell","role":"Allrounder","nationality":"Australia","image":"ASSETS/GLENNMAXWELL.png","runs":2500,"wickets":60,"sixes":210},
+  {"name":"Mohammed Siraj","role":"Bowler","nationality":"India","image":"ASSETS/MUHAMMEDSIRAJ.png","runs":150,"wickets":120,"sixes":2},
+  {"name":"Devdutt Padikkal","role":"Batsman","nationality":"India","image":"ASSETS/DEVDUTTPADIKKAL.png","runs":1800,"wickets":0,"sixes":90},
+  {"name":"Jitesh Sharma","role":"Wicketkeeper","nationality":"India","image":"ASSETS/JITESHSHARMA.png","runs":850,"wickets":0,"sixes":40},
+  {"name":"Jordan Cox","role":"Batsman","nationality":"England","image":"ASSETS/JORDANCOX.png","runs":400,"wickets":0,"sixes":30},
+  {"name":"Krunal Pandya","role":"Allrounder","nationality":"India","image":"ASSETS/KRUNALPANDYA.png","runs":1200,"wickets":85,"sixes":70},
+  {"name":"Phil Salt","role":"Batsman","nationality":"England","image":"ASSETS/PHILSALT.png","runs":900,"wickets":0,"sixes":80},
+  {"name":"Rajat Patidar","role":"Batsman","nationality":"India","image":"ASSETS/RAJATPATIDAR.png","runs":1100,"wickets":0,"sixes":65},
+  {"name":"Andy Flower","role":"Coach","nationality":"Zimbabwe","image":"ASSETS/ANDYFLOWER.png","runs":0,"wickets":0,"sixes":0},
+  {"name":"Josh","role":"Allrounder","nationality":"Australia","image":"ASSETS/JOSH.png","runs":450,"wickets":25,"sixes":35}
+]
